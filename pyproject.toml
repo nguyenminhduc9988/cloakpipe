@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cloakpipe"
+version = "0.1.0"
+description = "Redact secrets & PII from text before it reaches an LLM API, restore them in the response. Zero dependencies."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Minh-Duc Nguyen" }]
+keywords = ["llm", "redaction", "pii", "secrets", "privacy", "ai-agents"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Topic :: Security",
+]
+
+[project.urls]
+Homepage = "https://github.com/nguyenminhduc9988/cloakpipe"
+
+[project.scripts]
+cloakpipe = "cloakpipe:_main"
+
+[tool.setuptools]
+py-modules = ["cloakpipe"]
